@@ -9,9 +9,9 @@
 | Stakeholderanalyse  |   |   |   |   |   |
 | Anforderungsermittlung  |   |   |   |   |   |
 | Exposé-Abgabe   | 30.10.23  |   |   |   |   |
-| 1. Audit |   |   |   |   |   |
-| 2. Audit |   |   |   |   |   |
-| 3. Audit  |   |   |   |   |   |
-| 4. Audit  |   |   |   |   |   |
-| Poster |   |   |   |   |   |
-| Poster-Abgabe  |   |   |   |   |   |
+| 1. Audit | 13.11.23  |   |   |   |   |
+| 2. Audit | 11.12.23  |   |   |   |   |
+| 3. Audit | 22.01.24  |   |   |   |   |
+| 4. Audit | 26.02.24  |   |   |   |   |
+| Poster | 2.02.24  |   |   |   |   |
+| Poster-Abgabe  | 26.02.24  |   |   |   |   |
