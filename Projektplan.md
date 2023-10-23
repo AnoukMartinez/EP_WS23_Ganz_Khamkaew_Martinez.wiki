@@ -1,3 +1,8 @@
+Dieser Link führt auf die Sciebo Datei, die den aktuellsten Projektplan zeigt:
+
+https://th-koeln.sciebo.de/s/xPbAL1FvfuZJA5w
+
+
 | Aufgabe  | geplante Fertigstellung  | Fertigstellung am  | geplanter Zeitaufwand (h)  | tatächlicher Zeitaufwand (h)  | Verantwortliche*r |
 |---|---|---|---|---|---|
 | Exposé | 30.10.23  |   |   |   | am, jg  |
