@@ -17,4 +17,4 @@
 - Schüler*innen werden nicht genügend vom System motiviert und brechen die Aufgaben beim Bearbeiten ab
 - Fortschritt ist unübersichtlich für Lehrkräfte, und führt dazu, dass das System ungeeignet für eine Bewertung der Schüler ist
 - Mögliche körperliche Beeinträchtigung bei Schüler*innen, beispielweise durch Schreib-/Leseschwächen
-- System setzt gewisse Basismedienkompetenz vorraus, die bei Schüler*innen oder Lehrkräften eventuell nicht vorhanden sein könnte
+- System setzt gewisse Basismedienkompetenz voraus, die bei Schüler*innen oder Lehrkräften eventuell nicht vorhanden sein könnte
