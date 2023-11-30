@@ -1,6 +1,7 @@
 # Architekturiell
 - Die Aufgaben des Systems werden nicht in der vorhergesehenen Reihenfolge gestellt
 - Fortschritte der Schüler werden nicht ordnungsgemäß abgespeichert
+- Es kommt zu Problemen bei der Synchronisation des aktuellen Fortschritts
 # Interaktion von Anwendungsobjekten
 - Aufgaben können nicht korrekt aus der Datenbank gelesen werden 
 - Gespeicherte Daten werden beschädigt
