@@ -1,5 +1,14 @@
 # Architekturiell
+- Die Aufgaben des Systems werden nicht in der vorhergesehenen Reihenfolge gestellt
+- Fortschritte der Schüler werden nicht ordnungsgemäß abgespeichert
 # Interaktion von Anwendungsobjekten
+- Aufgaben können nicht korrekt aus der Datenbank gelesen werden 
+- Gespeicherte Daten werden beschädigt
 # Technisch
+- Crashes durch fehlende Systemanforderungen
+- Der Ausfall eines Endgerätes macht es unmöglich, den aktuellen Fortschritt am System wiederzuerlangen
+- Schüler haben keine Smartphones, und zusätzlich reicht die Menge der PCs ebenfalls nicht aus (Technische Mangel)
 # Kompetenzorientiert
-# Personell
+- Lehrkräfte installieren System falsch oder schaffen es gar nicht das System zu installieren
+- Es besteht keinerlei Interesse der Schulministerien, das System in den Schulalltag zu integrieren
+- Schüler*innen werden nicht genügend vom System motiviert
