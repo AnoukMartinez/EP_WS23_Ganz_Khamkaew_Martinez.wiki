@@ -7,9 +7,11 @@ Wenn die letzte Aufgabe erfolgreich bearbeitet wurde, wird ein finaler Score aus
 Die Aufgabe kann erfolgreich abgeschlossen werden. Es wird ein Endergebnis angezeigt.
 
 ## Fail-Kriterien
-Datenbankabfrage dauert länger als 10 Sekunden.<br>
 Daten aus der Datenbank können nicht richtig interpretiert werden.<br>
 Gespeicherte Daten werden beschädigt.<br>
+Verbindung zum Server kann nicht hergestellt werden.<br>
+Verbindung zum Server dauert länger als 10 Sekunden.<br>
+Verbindung zum Server bricht während des Bearbeiten der Aufgaben ab.<br>
 Die Schüler verlieren während der Bearbeitens der Aufgabe die Motivation, und brechen während des bearbeitens ab.<br>
 Die Schüler werden währene des Schulalltages nicht fertig und haben keine Möglichkeit, die Aufgaben zu Hause weiter zu bearbeiten.
 
