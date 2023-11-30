@@ -10,6 +10,7 @@
 - Crashes durch fehlende Systemanforderungen
 - Der Ausfall eines Endgerätes macht es unmöglich, den aktuellen Fortschritt am System wiederzuerlangen
 - Schüler haben keine Smartphones, und zusätzlich reicht die Menge der PCs ebenfalls nicht aus (Technische Mangel)
+- Schüler*innen haben privat eine instabile Internetverbindung
 # Personell
 - Lehrkräfte installieren System falsch oder schaffen es gar nicht das System zu installieren
 - Es besteht keinerlei Interesse der Schulministerien, das System in den Schulalltag zu integrieren
