@@ -4,7 +4,7 @@ Als Proof Of Concept entwickeln wir einen Prototypen für eine Webapp. Der Proto
 Wenn die letzte Aufgabe erfolgreich bearbeitet wurde, wird ein finaler Score ausgegeben. Je nachdem, wie gut die Fragen beantwortet wurden, wird entsprechend Feedback an den Nutzer ausgegeben. Bei <50% richtig beantworteten Fragen wird ein negatives Feedback gegeben. Bei >=50% wird ein gutes Feedback gegeben. Bei 100% wird ein perfektes Feedback gegeben.
 
 ## Exit-Kriterien
-Die Aufgabe kann erfolgreich abgeschlossen. Es wird ein Endergebnis angezeigt.
+Die Aufgabe kann erfolgreich abgeschlossen werden. Es wird ein Endergebnis angezeigt.
 
 ## Fail-Kriterien
 Datenbankabfrage dauert länger als 10 Sekunden.<br>
