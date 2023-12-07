@@ -18,3 +18,12 @@
 - Fortschritt ist unübersichtlich für Lehrkräfte, und führt dazu, dass das System ungeeignet für eine Bewertung der Schüler ist
 - Mögliche körperliche Beeinträchtigung bei Schüler*innen, beispielweise durch Schreib-/Leseschwächen
 - System setzt gewisse Basismedienkompetenz voraus, die bei Schüler*innen oder Lehrkräften eventuell nicht vorhanden sein könnte
+
+
+---
+
+- Grafiken können nicht richtig geladen werden
+- Abschluss eines Kapitels ist nicht möglich (abschicken Button zB. klappt nicht)
+- Fehlerhafte / Ungenaue Darstellung an einem zu kleinen Display
+- Lehrer*innen fehlt fachliches Wissen um Schüler*innen bei Fragen/ Problemen zu unterstüzen
+- Fragen / Aufgabestellungen werden nicht von allen verstanden
