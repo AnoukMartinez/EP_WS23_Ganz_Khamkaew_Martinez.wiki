@@ -36,3 +36,21 @@ Wir haben unsere Projektrisiken zunächst in Kategorien unterteilt, und dann je 
 -> Das Spiel hat selber interne Erklärungen zu den Aufgaben, um den Lehrern diese Aufgabe im schlimmsten Fall "abzunehmen". Lehrer sollen auch in der Lage sein, das Spiel zu spielen und zu lernen
 - Fehlerhafte / Ungenaue Darstellung an einem zu kleinen Display<br>
 -> In der Implementierung könnten wir genauer auf Plattformspezifische Schwierigkeiten achten
+- Fragen / Aufgabestellungen werden nicht von allen verstande<br>
+-> Kleine Tooltips sind mit einem Klick auf ein Fragezeichen bei jeder Aufgabe erhältlich, falls der Aufgabentyp für manche Schüler nicht intuitiv genug ist
+- Fortschritt ist unübersichtlich für Lehrkräfte, und führt dazu, dass das System ungeeignet für eine Bewertung der Schüler ist<br>
+-> Sollten wir bei der Implementierung drauf achten, dass das Design des UI einfach verständlich ist
+- Die Aufgaben des Systems werden nicht in der vorhergesehenen Reihenfolge gestellt<br>
+-> Sollten wir bei der Implementierung drauf achten, dass man sich nicht selbst "softlocken" kann
+- Aufgaben können nicht korrekt aus der Datenbank gelesen werden<br>
+-> 
+- Abschluss eines Kapitels ist nicht möglich (abschicken Button zB. klappt nicht)<br>
+-> 
+- Fortschritte der Schüler werden nicht ordnungsgemäß abgespeichert
+-> Lokales Backup könnte erstellt werden, um Datenverlust hervorzubeugen
+- Es kommt zu Problemen bei der Synchronisation des aktuellen Fortschritts
+-> 
+- Gespeicherte Daten werden beschädigt
+-> Vielleicht einen Backup einbauen falls Daten beschädigt werden, damit Schüler ihr zuletzt bearbeitetes Level auswählen können
+- Lehrkräfte installieren System falsch oder schaffen es gar nicht das System zu installieren
+-> Da haben wir generell nicht so viel Einfluss drauf, aber das mindeste dass wir machen könnten ist dass wir eine kleine Erklärung bei der Anmeldung mit einem Lehreraccount beilegen
