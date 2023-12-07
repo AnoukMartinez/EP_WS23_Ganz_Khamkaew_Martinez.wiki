@@ -1,29 +1,34 @@
-# Architekturiell
-- Die Aufgaben des Systems werden nicht in der vorhergesehenen Reihenfolge gestellt
-- Fortschritte der Schüler werden nicht ordnungsgemäß abgespeichert
-- Es kommt zu Problemen bei der Synchronisation des aktuellen Fortschritts
-# Interaktion von Anwendungsobjekten
-- Aufgaben können nicht korrekt aus der Datenbank gelesen werden 
-- Gespeicherte Daten werden beschädigt
-- Verbindung zum Server kann nicht hergestellt werden
-# Technisch
-- Crashes durch fehlende Systemanforderungen
-- Der Ausfall eines Endgerätes macht es unmöglich, den aktuellen Fortschritt am System wiederzuerlangen
-- Schüler haben keine Smartphones, und zusätzlich reicht die Menge der PCs ebenfalls nicht aus (Technische Mangel)
-- Schüler*innen haben privat eine instabile Internetverbindung
-# Personell
-- Lehrkräfte installieren System falsch oder schaffen es gar nicht das System zu installieren
-- Es besteht keinerlei Interesse der Schulministerien, das System in den Schulalltag zu integrieren
-- Schüler*innen werden nicht genügend vom System motiviert und brechen die Aufgaben beim Bearbeiten ab
-- Fortschritt ist unübersichtlich für Lehrkräfte, und führt dazu, dass das System ungeeignet für eine Bewertung der Schüler ist
-- Mögliche körperliche Beeinträchtigung bei Schüler*innen, beispielweise durch Schreib-/Leseschwächen
-- System setzt gewisse Basismedienkompetenz voraus, die bei Schüler*innen oder Lehrkräften eventuell nicht vorhanden sein könnte
+Wir haben unsere Projektrisiken zunächst in Kategorien unterteilt, und dann je nach Einflussgrad bewertet. Mit kleineren Zahlen bewertete Risiken sind von uns demnach realistisch behandelbar, höhere Zahlen liegen eventuell eher außerhalb unseres Aufgabenbereiches.
 
+# Architekturiell
+- (7) Die Aufgaben des Systems werden nicht in der vorhergesehenen Reihenfolge gestellt
+- (5) Fortschritte der Schüler werden nicht ordnungsgemäß abgespeichert
+- (6) Es kommt zu Problemen bei der Synchronisation des aktuellen Fortschritts
+- (2) Fehlerhafte / Ungenaue Darstellung an einem zu kleinen Display
+# Interaktion von Anwendungsobjekten
+- (3) Aufgaben können nicht korrekt aus der Datenbank gelesen werden 
+- (8) Gespeicherte Daten werden beschädigt
+- (18) Verbindung zum Server kann aufgrund einer mangelhaften Internetverbindung nicht hergestellt werden
+# Technisch
+- (15) Crashes durch fehlende Systemanforderungen
+- (16) Der Ausfall eines Endgerätes macht es unmöglich, den aktuellen Fortschritt am System wiederzuerlangen
+- (20) Schüler haben keine Smartphones, und zusätzlich reicht die Menge der PCs ebenfalls nicht aus (Technische Mangel)
+- (19) Schüler*innen haben privat eine instabile Internetverbindung
+- (17) Grafiken können nicht richtig geladen werden
+- (4) Abschluss eines Kapitels ist nicht möglich (abschicken Button zB. klappt nicht)
+# Personell
+- (9) Lehrkräfte installieren System falsch oder schaffen es gar nicht das System zu installieren
+- (21) Es besteht keinerlei Interesse der Schulministerien, das System in den Schulalltag zu integrieren
+- (1) Schüler*innen werden nicht genügend vom System motiviert und brechen die Aufgaben beim Bearbeiten ab
+- (11) Fortschritt ist unübersichtlich für Lehrkräfte, und führt dazu, dass das System ungeeignet für eine Bewertung der Schüler ist
+- (13) Mögliche körperliche Beeinträchtigung bei Schüler*innen, beispielweise durch Schreib-/Leseschwächen
+- (14) System setzt gewisse Basismedienkompetenz voraus, die bei Schüler*innen oder Lehrkräften eventuell nicht vorhanden sein könnte
+- (12) Lehrer*innen fehlt fachliches Wissen um Schüler*innen bei Fragen/ Problemen zu unterstüzen
+- (10) Fragen / Aufgabestellungen werden nicht von allen verstanden
 
 ---
 
-- Grafiken können nicht richtig geladen werden
-- Abschluss eines Kapitels ist nicht möglich (abschicken Button zB. klappt nicht)
-- Fehlerhafte / Ungenaue Darstellung an einem zu kleinen Display
-- Lehrer*innen fehlt fachliches Wissen um Schüler*innen bei Fragen/ Problemen zu unterstüzen
-- Fragen / Aufgabestellungen werden nicht von allen verstanden
+
+
+
+
