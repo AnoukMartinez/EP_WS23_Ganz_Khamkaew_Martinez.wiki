@@ -1,7 +1,7 @@
 ## Beschreibung
 Als Proof Of Concept entwickeln wir einen Prototypen für eine Webapp. Der Prototyp soll ein Menü und zwei Beispielaufgaben enthalten. Mit dem Menü kann interagiert, und eine Aufgabe gestartet werden. Die Aufgabe wird dann angezeigt und kann bearbeitet werden. Beim richtigen beantworten der Frage wird eine entsprechende Punktzahl zum Score hinzugefügt. Wenn eine Frage falsch beantwortet wurde, wird eine Erklärung angezeigt. 
 
-Wenn die letzte Aufgabe erfolgreich bearbeitet wurde, wird ein finaler Score ausgegeben. Je nachdem, wie gut die Fragen beantwortet wurden, wird entsprechend Feedback an den Nutzer ausgegeben. Bei <50% richtig beantworteten Fragen wird ein negatives Feedback gegeben. Bei >=50% wird ein gutes Feedback gegeben. Bei 100% wird ein perfektes Feedback gegeben.
+Wenn die letzte Aufgabe erfolgreich bearbeitet wurde, wird ein finaler Score ausgegeben. Je nachdem, wie gut die Fragen beantwortet wurden, wird entsprechend Feedback an den Nutzer ausgegeben. Bei <50% richtig beantworteten Fragen wird eine Erklärung gezeigt. Bei >=50% wird ein gutes Feedback gegeben. Bei 100% wird ein perfektes Feedback gegeben.
 
 ## Exit-Kriterien
 Die Aufgabe kann erfolgreich abgeschlossen werden. Es wird ein Endergebnis angezeigt.
