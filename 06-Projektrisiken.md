@@ -28,7 +28,11 @@ Wir haben unsere Projektrisiken zunächst in Kategorien unterteilt, und dann je 
 
 ---
 
+## Wie realistisch ist die Lösung der Probleme in unserem Einflussbereich in dem Prototypen?
 
-
-
-
+- Schüler*innen werden nicht genügend vom System motiviert und brechen die Aufgaben beim Bearbeiten ab<br>
+-> Schlechtes Feedback nach einer nicht richtig beantworteten Aufgabe wird ersetzt durch neutralere Erklärungen und Tipps mit einem Tippmünzen System
+- Lehrer*innen fehlt fachliches Wissen um Schüler*innen bei Fragen/ Problemen zu unterstüzen<br>
+-> Das Spiel hat selber interne Erklärungen zu den Aufgaben, um den Lehrern diese Aufgabe im schlimmsten Fall "abzunehmen". Lehrer sollen auch in der Lage sein, das Spiel zu spielen und zu lernen
+- Fehlerhafte / Ungenaue Darstellung an einem zu kleinen Display<br>
+-> In der Implementierung könnten wir genauer auf Plattformspezifische Schwierigkeiten achten
