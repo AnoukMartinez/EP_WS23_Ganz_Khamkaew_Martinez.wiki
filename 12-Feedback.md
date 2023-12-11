@@ -21,5 +21,5 @@
 * Folie mit Projektrisiken vorbildlich; klar zu erkennen, wie gearbeitet wurde
 * Github Wiki übersichtlich
 
-### Sonstiges Feedback
+### Sonstiges
 * Wir sind ein schönes Team
