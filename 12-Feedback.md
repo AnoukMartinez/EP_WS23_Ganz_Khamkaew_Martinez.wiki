@@ -6,8 +6,8 @@
 * es kann nicht garantiert werden, welche Emotionen (z.B. Spaß) Schüler*innen bei der Benutzung des Systems empfinden, da individuell
 
 ### Proof of Concept
-* Projektrisiken nach Eintrittswahrscheinlichkeit sortieren
-* Proof of Concept soll sich nach den Projektrisiken richten
+* Projektrisiken nach Eintrittswahrscheinlichkeit sortieren (Mit Begründung, normalerweise wird Eintrittswahrscheinlichkeit gegen den potentiellen Schaden bewertet/abgewogen)
+* Proof of Concept soll sich nach den Projektrisiken richten (Nur nach den gravierendsten)
 * Proof of Concept kleiner gestalten
 
 ### Hilfestellung
@@ -16,6 +16,8 @@
 * Open Spaces können genutzt werden, um Fragen bzgl. des Codes zu stellen
 
 ### Präsentation
+* Iterierte Artefakte sollten nach ganz vorne auf die erste Slide
+* Seitenzahlen auf den Slides
 * Projektplan in die Folien mitaufnehmen
 * Extra Folie für die geplanten Artefakte für das nächste Audit
 * Folie mit Projektrisiken vorbildlich; klar zu erkennen, wie gearbeitet wurde
