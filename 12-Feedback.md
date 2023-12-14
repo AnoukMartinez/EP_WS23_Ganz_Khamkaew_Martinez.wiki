@@ -1,19 +1,19 @@
 ## Audit 1 vom 13.11.2023
 
 ### Präsentation
-* Foliennotizen müssen aussagekräftiger werden, die Präsentation soll ohne ...
+* [ ] Foliennotizen müssen aussagekräftiger werden, die Präsentation soll ohne ...
 
 ## Audit 2 vom 11.12.2023
 
 ### Anforderungen
-* Anforderungen sollen technologiefrei formuliert sein
-* es sollen mehr funktionale "muss"-Anforderungen formuliert werden
+* [ ] Anforderungen sollen technologiefrei formuliert sein
+* [ ] es sollen mehr funktionale "muss"-Anforderungen formuliert werden
 * es kann nicht garantiert werden, welche Emotionen (z.B. Spaß) Schüler*innen bei der Benutzung des Systems empfinden, da individuell
 
 ### Proof of Concept
-* Projektrisiken nach Eintrittswahrscheinlichkeit sortieren (Mit Begründung, normalerweise wird Eintrittswahrscheinlichkeit gegen den potentiellen Schaden bewertet/abgewogen)
+* [ ] Projektrisiken nach Eintrittswahrscheinlichkeit sortieren (Mit Begründung, normalerweise wird Eintrittswahrscheinlichkeit gegen den potentiellen Schaden bewertet/abgewogen)
 * Proof of Concept soll sich nach den Projektrisiken richten (Nur nach den gravierendsten)
-* Proof of Concept kleiner gestalten
+* [ ] Proof of Concept kleiner gestalten
 
 ### Hilfestellung
 * Quellen für Codesnippets angeben
