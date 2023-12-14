@@ -58,5 +58,11 @@ Wir haben unsere Projektrisiken zunächst in Kategorien unterteilt, und dann je 
 
 ## Projektrisiken äbgewägt nach Eintrittswahrscheinlichkeit und den potentiellen Schaden
 
+![image](https://github.com/AnoukMartinez/EP_WS23_Ganz_Khamkaew_Martinez/assets/22712239/7fc5514e-584e-4c37-bd81-7d1685262d85)
+
+Die Projektrisiken erhielten jeweils einen Wert von 1-12 für die Eintrittswahrscheinlichkeit und den potentiellen Schaden. Wir multiplizieren die beiden Werte und finden hierdurch heraus, welche Projektrisiken wir bei der Entwicklung priorisieren sollen. Z.B. wurde das Risiko "Aufgaben können nicht korrekt von der Datenbank gelesen werden" mit 4 und 8 bewertet und ist mit 32 ein Projektrisiko, welches eine geringe Prioriät besitzt.
+
+Eintrittswahrscheinlichkeit x Potentieller Schaden = Risiko
+
 ![image](https://github.com/AnoukMartinez/EP_WS23_Ganz_Khamkaew_Martinez/assets/22712239/b0d97ef2-d044-4b9c-bd41-1f1e90b88362)
 
