@@ -1,10 +1,10 @@
 ## Funktionale Anforderungen
 
-- Das System sollte den Schüler*innen die Möglichkeit bieten, für ihre Lernfortschritte Feedback zu erhalten.
-- Das System muss den Schüler*innen die Möglichkeit bieten, durch Klicken und Texteingaben die Aufgaben zu bearbeiten.
-- Das System sollte in der Lage sein, den Fortschritt der Schüler*innen zwischen mehreren Endgeräten aktuell zu halten.
-- Schüler*innen sollten dazu in der Lage sein, bereits erfüllte Aufgaben zu wiederholen.
-- Das System sollte in der Lage sein, Schüler*innen sowohl intrinsisch als auch extrinsisch zu motivieren.
+- Das System muss den Schüler*innen die Möglichkeit bieten, für ihre Lernfortschritte Feedback zu erhalten.
+- Das System muss den Schüler*innen die Möglichkeit bieten, Aufgaben durch Interaktion mit dem System zu bearbeiten.
+- Der Fortschritt sollte immer aktuell gehalten werden.
+- Schüler*innen müssen dazu in der Lage sein, bereits erfüllte Aufgaben zu wiederholen.
+- Das System muss in der Lage sein, Schüler*innen sowohl intrinsisch als auch extrinsisch zu motivieren.
 
 - Das System sollte den Lehrer\*innen die Möglichkeit bieten, den Fortschritt ihrer Schüler*innen betrachten zu können.
 
