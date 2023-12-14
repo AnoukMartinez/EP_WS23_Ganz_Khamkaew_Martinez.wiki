@@ -54,3 +54,9 @@ Wir haben unsere Projektrisiken zunächst in Kategorien unterteilt, und dann je 
 -> Vielleicht einen Backup einbauen falls Daten beschädigt werden, damit Schüler ihr zuletzt bearbeitetes Level auswählen können
 - Lehrkräfte installieren System falsch oder schaffen es gar nicht das System zu installieren
 -> Da haben wir generell nicht so viel Einfluss drauf, aber das mindeste dass wir machen könnten ist dass wir eine kleine Erklärung bei der Anmeldung mit einem Lehreraccount beilegen
+
+
+## Projektrisiken äbgewägt nach Eintrittswahrscheinlichkeit und den potentiellen Schaden
+
+![image](https://github.com/AnoukMartinez/EP_WS23_Ganz_Khamkaew_Martinez/assets/22712239/b0d97ef2-d044-4b9c-bd41-1f1e90b88362)
+
