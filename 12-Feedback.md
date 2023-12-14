@@ -1,3 +1,8 @@
+## Audit 1 vom 13.11.2023
+
+### Präsentation
+*Foliennotizen müssen aussagekräftiger werden, die Präsentation soll ohne ...
+
 ## Audit 2 vom 11.12.2023
 
 ### Anforderungen
