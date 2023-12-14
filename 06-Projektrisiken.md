@@ -67,3 +67,4 @@ Eintrittswahrscheinlichkeit x Potentieller Schaden = Risiko
 
 ![image](https://github.com/AnoukMartinez/EP_WS23_Ganz_Khamkaew_Martinez/assets/22712239/b0d97ef2-d044-4b9c-bd41-1f1e90b88362)
 
+Bei der Implementierung des Prototyps möchten wir alle Projektrisiken berücksichtigen. Aus den 5 Projektrisiken mit dem höchsten Wert definieren wir unsere POCs.
