@@ -10,24 +10,24 @@
 
 ## Qualitative Anforderungen
 
-- Das System sollte den Schüler*innen die Möglichkeit bieten, Spaß bei der Bearbeitung der Aufgaben zu haben, damit diese nicht die Motivation verlieren.
-- Das System sollte für die Schüler*innen einfach und intuitiv zu verstehen sein.
+- Das System sollte den Schüler\*innen die Möglichkeit bieten, Spaß bei der Bearbeitung der Aufgaben zu haben, damit diese nicht die Motivation verlieren.
+- Das System sollte für die Schüler\*innen einfach und intuitiv zu verstehen sein.
 
 - Das System muss fähig sein, mit aktuellen Informationen relevant zu bleiben.
 - Das System muss fähig sein, alte Aufgabentypen an neue Informationen anzupassen.
 - Das System sollte mit angesehenen Organisationen zusammenarbeiten, um auf dem neuesten Stand zu bleiben.
 - Das System sollte mit angesehenen Organisationen zusammenarbeiten, und den Schüler*innen sicherheitskritische Informationen zu vermitteln.
 
-- Das System sollte es den Lehrer*innen einfach machen, das System lauffähig zu machen, zu verstehen und den Schüler*innen zu erklären.
+- Das System sollte es den Lehrer\*innen einfach machen, das System lauffähig zu machen, zu verstehen und den Schüler\*innen zu erklären.
 - Das System sollte in der Lage sein, ältere Betriebssystemversionen zu unterstützen.
 
-- Bei Verlust der Internetverbindung sollten Schüler*innen in der Lage sein, das System weiter nutzen können.
+- Bei Verlust der Internetverbindung sollten Schüler\*innen in der Lage sein, das System weiter nutzen können.
 - Das System sollte eine Möglichkeit bieten, trotz mangelnden Ressourcen funktional zu bleiben.
 
 ## Organisationale Anforderungen
 
 - Das System sollte von dem Schulministerium gefördert werden, und von Interesse zu sein in das Curriculum integriert zu werden.
 
-- Die Schule muss fähig sein, Schüler*innen andere Möglichkeiten zur Verfügung stellen, das System zu benutzen.
+- Die Schule muss fähig sein, Schüler\*innen andere Möglichkeiten zur Verfügung stellen, das System zu benutzen.
 
 - Das System muss in der Lage sein, den Lehrstoff und die Lernziele in der Schule zu unterstützen.
