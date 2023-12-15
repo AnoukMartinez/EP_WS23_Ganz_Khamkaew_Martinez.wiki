@@ -11,7 +11,7 @@
 * es kann nicht garantiert werden, welche Emotionen (z.B. Spaß) Schüler*innen bei der Benutzung des Systems empfinden, da individuell
 
 ### Proof of Concept
-* [ ] Projektrisiken nach Eintrittswahrscheinlichkeit sortieren (Mit Begründung, normalerweise wird Eintrittswahrscheinlichkeit gegen den potentiellen Schaden bewertet/abgewogen)
+* [X] ~~Projektrisiken nach Eintrittswahrscheinlichkeit sortieren (Mit Begründung, normalerweise wird Eintrittswahrscheinlichkeit gegen den potentiellen Schaden bewertet/abgewogen)~~
 * Proof of Concept soll sich nach den Projektrisiken richten (Nur nach den gravierendsten)
 * [ ] Proof of Concept kleiner gestalten
 
