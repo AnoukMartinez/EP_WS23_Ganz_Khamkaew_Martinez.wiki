@@ -6,8 +6,8 @@
 ## Audit 2 vom 11.12.2023
 
 ### Anforderungen
-* [ ] Anforderungen sollen technologiefrei formuliert sein
-* [ ] es sollen mehr funktionale "muss"-Anforderungen formuliert werden
+* [x] Anforderungen sollen technologiefrei formuliert sein
+* [x] es sollen mehr funktionale "muss"-Anforderungen formuliert werden
 * es kann nicht garantiert werden, welche Emotionen (z.B. Spaß) Schüler*innen bei der Benutzung des Systems empfinden, da individuell
 
 ### Proof of Concept
