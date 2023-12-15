@@ -1,6 +1,6 @@
 # PoC 1 : Aufgabenprototyp mit Feedback Funktion
 ## Risiken die wir behandeln möchten
-Schüler*innen werden nicht genügend vom System motiviert, und brechen die Aufgabe während des Bearbeitens ab.<br>
+Schüler\*innen werden nicht genügend vom System motiviert, und brechen die Aufgabe während des Bearbeitens ab.<br>
 Lehrer\*innen fehlt fachliches Wissen um Schüler*innen bei Fragen/Problemen zu unterstützen.<br>
 Fortschritt ist unübersichtlich für Lehrkräfte und führt dazu, dass das System ungeeignet für eine Bewertung der Schüler\*innen ist.
 
@@ -18,6 +18,7 @@ Der Nutzer verliert während des Bearbeitens der Aufgabe die Motivation, und bri
 Das falsche Feedback wird an den Nutzer zurückgegeben.
 
 ## Fallbacks
+Eine Fehler wird dem Nutzer angezeigt, in dem der Nutzer darauf hingewiesen wird, dass die Funktion nicht ordnungsgemäß funktioniert, und dass er bitte versuchen soll, das System neu zu starten.
 
 # PoC 2 : Levelauswahl
 
@@ -32,11 +33,13 @@ Alle Locations wurden besichtigt, und die drei Punkte haben alle einen Haken sta
 
 ## Fail Kriterium
 Das System reagiert nicht aus das Klicken bestimmter Locations.<br>
-Die Location die angezeigt wird, passt nicht zu der Location Beschreibung.
+Die Location die angezeigt wird, passt nicht zu der Location Beschreibung.<br>
+Das Bild für die entsprechende Location wird nicht gefunden.
 
 ## Fallbacks
-Der Fortschritt wird zwischengespeichert, damit bei Verlust der Verbindung nicht immer alle Aufgaben neu bearbeitet werden müssen.<br>
-Das System erzählt eine Geschichte, die die Schüler nur zuende erleben können, wenn sie alle Aufgaben bearbeiten.
+Der Fortschritt wird zwischengespeichert, damit bei Verlust der Verbindung nicht immer alle Aufgaben neu bearbeitet werden müssen.
+Eine Fehler wird dem Nutzer angezeigt, in dem der Nutzer darauf hingewiesen wird, dass die Funktion nicht ordnungsgemäß funktioniert, und dass er bitte versuchen soll, das System neu zu starten.<br>
+Falls das Bild im System nicht gefunden wird, oder das Gerät zu alt ist um bestimmte Bibliotheken aufzurufe, wird stattdessen ein Text mit einem entsprechendem Hinweis auf den Fehler angezeigt.
 
 # PoC 3 : Erklärungen
 
@@ -50,7 +53,10 @@ Der Nutzer kann ein kleines Fragezeichen anklicken, um eine Erklärung zum Bearb
 Der Nutzer konnte erfolgreich auf das Fragezeichen tippen, und es wurde eine Erklärung in einem neuen Popup ausgegeben.
 
 ## Fail Kriterien
+Das System reagiert nicht auf das Klicken des Fragezeichen Symbols.<br>
+Es wird nach dem Klicken keine Erklärung an den Nutzer ausgegeben.<br>
+Das Popup mit den Erklärungen ist nach dem Klicken leer.
 
 ## Fallbacks
-
+Eine Fehler wird dem Nutzer angezeigt, in dem der Nutzer darauf hingewiesen wird, dass die Funktion nicht ordnungsgemäß funktioniert, und dass er bitte versuchen soll, das System neu zu starten.
 
