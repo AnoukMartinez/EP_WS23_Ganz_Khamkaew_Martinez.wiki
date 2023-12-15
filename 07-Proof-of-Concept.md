@@ -1,20 +1,56 @@
+# PoC 1 : Aufgabenprototyp mit Feedback Funktion
+## Risiken die wir behandeln möchten
+Schüler*innen werden nicht genügend vom System motiviert, und brechen die Aufgabe während des Bearbeitens ab.<br>
+Lehrer\*innen fehlt fachliches Wissen um Schüler*innen bei Fragen/Problemen zu unterstützen.<br>
+Fortschritt ist unübersichtlich für Lehrkräfte und führt dazu, dass das System ungeeignet für eine Bewertung der Schüler\*innen ist.
+
 ## Beschreibung
-Als Proof Of Concept entwickeln wir einen Prototypen für eine Webapp. Der Prototyp soll ein Menü und zwei Beispielaufgaben enthalten. Mit dem Menü kann interagiert, und eine Aufgabe gestartet werden. Die Aufgabe wird dann angezeigt und kann bearbeitet werden. Beim richtigen beantworten der Frage wird eine entsprechende Punktzahl zum Score hinzugefügt. Wenn eine Frage falsch beantwortet wurde, wird eine Erklärung angezeigt. 
+Der Proof of Concept besteht einer sehr simplen Beispielaufgabe. Die Aufgabe besteht aus einem Textfeld in dem eine bestimmte Eingabe gemacht werden soll.
 
-Wenn die letzte Aufgabe erfolgreich bearbeitet wurde, wird ein finaler Score ausgegeben. Je nachdem, wie gut die Fragen beantwortet wurden, wird entsprechend Feedback an den Nutzer ausgegeben. Bei <50% richtig beantworteten Fragen wird eine Erklärung gezeigt. Bei >=50% wird ein gutes Feedback gegeben. Bei 100% wird ein perfektes Feedback gegeben.
+Nach dem Bearbeiten wird ein Feedback ausgegeben, je nachdem ob die Aufgabe richtig oder falsch beantwortet wurde. Beim richtigen Beantworten der Frage wird eine entsprechende Punktzahl zum Score hinzugefügt. Wenn die Frage falsch beantwortet wurde, wird eine Erklärung angezeigt. 
 
-## Exit-Kriterien
-Die Aufgabe kann erfolgreich abgeschlossen werden. Es wird ein Endergebnis angezeigt.
+## Exit Kriterium
+Die Aufgabe konnte erfolgreich abgeschlossen werden, und es wird ein Feedback angezeigt.
 
 ## Fail-Kriterien
-Daten aus der Datenbank können nicht richtig interpretiert werden.<br>
-Gespeicherte Daten werden beschädigt.<br>
-Verbindung zum Server kann nicht hergestellt werden.<br>
-Verbindung zum Server dauert länger als 10 Sekunden.<br>
-Verbindung zum Server bricht während des Bearbeiten der Aufgaben ab.<br>
-Die Schüler verlieren während der Bearbeitens der Aufgabe die Motivation, und brechen während des bearbeitens ab.<br>
-Die Schüler werden währene des Schulalltages nicht fertig und haben keine Möglichkeit, die Aufgaben zu Hause weiter zu bearbeiten.
+Die Applikation crasht während des Bearbeiten der Aufgabe.<br>
+Der Nutzer verliert während des Bearbeitens der Aufgabe die Motivation, und bricht die Bearbeitung ab.<br>
+Das falsche Feedback wird an den Nutzer zurückgegeben.
+
+## Fallbacks
+
+# PoC 2 : Levelauswahl
+
+## Risiken die wir behandeln möchten
+Keine Risiken werden behandelt, aber es wird eine wichtige Kernfunktionalität validiert (In diesem Fall die Levelauswahl).
+
+## Beschreibung
+Als zwiter Proof of Concept fungiert ein Prototyp für die Levelauswahl. Es wird ein Bild mit drei roten Punkten mit Ausrufezeichen und einem Titel angezeigt. Wenn auf einen der Punkte geklickt wird, wird ein neues Bild passend zu dem Titel angezeigt. Danach wird das Aufrufezeichen von der Übersicht entfernt und durch einen Haken ersetzt.
+
+## Exit Kriterium
+Alle Locations wurden besichtigt, und die drei Punkte haben alle einen Haken statt dem Ausrufezeichen.
+
+## Fail Kriterium
+Das System reagiert nicht aus das Klicken bestimmter Locations.<br>
+Die Location die angezeigt wird, passt nicht zu der Location Beschreibung.
 
 ## Fallbacks
 Der Fortschritt wird zwischengespeichert, damit bei Verlust der Verbindung nicht immer alle Aufgaben neu bearbeitet werden müssen.<br>
 Das System erzählt eine Geschichte, die die Schüler nur zuende erleben können, wenn sie alle Aufgaben bearbeiten.
+
+# PoC 3 : Erklärungen
+
+## Risiken die wir behandeln möchten
+Fragen/Aufgabenstellungen werden nicht von allen verstanden.
+
+## Beschreibung
+Der Nutzer kann ein kleines Fragezeichen anklicken, um eine Erklärung zum Bearbeiten eines spezifischen Teilaufgabentypens zu bekommen.
+
+## Exit Kriterium
+Der Nutzer konnte erfolgreich auf das Fragezeichen tippen, und es wurde eine Erklärung in einem neuen Popup ausgegeben.
+
+## Fail Kriterien
+
+## Fallbacks
+
+
