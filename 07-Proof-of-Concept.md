@@ -60,3 +60,29 @@ Das Popup mit den Erklärungen ist nach dem Klicken leer.
 ## Fallbacks
 Eine Fehler wird dem Nutzer angezeigt, in dem der Nutzer darauf hingewiesen wird, dass die Funktion nicht ordnungsgemäß funktioniert, und dass er bitte versuchen soll, das System neu zu starten.
 
+# PoC 4 : Firebase Integration mit Multiplatform-App
+## Beschreibung
+Der Proof of Concept soll zeigen, dass die die in PoC 1, 2 und 3 genannten Elemente von der Datenbank abgerufen werden können.
+
+## Exit-Kriterium
+Es kann auf die benötigten Daten zugegriffen werden.
+
+## Fail-Kriterium
+Es besteht keine Internetverbindung und es kann nicht auf die Daten zugegriffen werden. 
+
+## Fall-Backs
+Dem Nutzer werden die durch Firebase gecachten Daten zur Verfügung gestellt, um die Aufgaben zu beenden und Erklärungen abzurufen.
+Sollte es keine gecachten Daten geben, werden die Nutzer*innen darauf hingewiesen, dass eine Internetverbindung zur Aktualisierung der Daten benötigt wird.
+
+# PoC 5 : Funktionalitäten des Systems bleiben erhalten, nachdem die Internetverbindung abgebrochen wurde.
+Dieser Proof of Concept testet die Lauffähigkeit der App bei einem plötzlichen Internetabbruch. 
+
+## Exit-Kriterium
+Aufgaben und Erklärungen konnten abgerufen werden, selbst wenn keine Internetverbindung besteht.
+
+## Fail-Kriterium
+Es befinden sich keine Daten im Cache und Aufgaben können nicht beendet bzw. Erklärungen abgerufen werden
+
+## Fallbacks
+Es wird eine Fehlermeldung angezeigt, in dem darauf hingewiesen wird, dass eine Internetverbindung benötigt wird.
+
