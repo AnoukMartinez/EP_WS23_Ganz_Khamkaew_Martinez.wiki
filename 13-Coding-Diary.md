@@ -15,3 +15,18 @@
         * [Problem war hier näher beschrieben](https://youtrack.jetbrains.com/issue/KTIJ-18408)
 * Installation der Kotlin experimental Version
 
+### 12.01.2024
+* Navcontroller funktioniert noch nicht in Compose Multiplatform
+    * [Recherche nach Alternativen](https://www.jetbrains.com/help/kotlin-multiplatform-dev/compose-navigation-routing.html)
+    * [PreCompose](https://tlaster.github.io/PreCompose/) sah passend aus (Simple Funktionalitäten, Scene System ist einfach zu verstehen und zu implementieren)
+        * Zunächst Schwierigkeiten bei der Integrierung, dann allerdings sehr einfache Implementierung
+
+### 14.01.2023
+* JSON Deserialization
+    * Plan, Scripts und Aufgaben als JSON zu speichern
+    * Zuerst Versuch interne Bibliothek und kotlinx Serialisation zu benutzen, aber ließ sich nicht importieren, und die meisten Online Tutorials waren auf Java oder Maven bezogen
+    * Versuch GSON zu benutzen, allerdings Probleme den Dateipfad für die JSON zu finden
+    * Dann Tipp für Jackson
+        * Zunächst Schwierigkeiten, aber dann Tutorial speziell für [Kotlin Integration](https://github.com/FasterXML/jackson-module-kotlin) gefunden
+        * Funktionierte ohne Probleme wenn JSON als String Variable im Code ist
+
