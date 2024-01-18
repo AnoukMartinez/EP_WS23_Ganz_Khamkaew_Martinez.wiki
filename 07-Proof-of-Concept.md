@@ -78,7 +78,8 @@ Eine Fehler wird dem Nutzer angezeigt, in dem der Nutzer darauf hingewiesen wird
 
 ## Implementierung im Code
 [Hier ist der Hilfe Button im Level View](https://github.com/AnoukMartinez/EP_WS23_Ganz_Khamkaew_Martinez/blob/main/composeApp/src/commonMain/kotlin/Views/LevelView.kt#L73-L90) mit einem [Platzhalter Beispiel](https://github.com/AnoukMartinez/EP_WS23_Ganz_Khamkaew_Martinez/blob/main/composeApp/src/commonMain/kotlin/Views/LevelView.kt#L79-L84) dafür welcher Text dort stehen könnte<br>
-[Hier das Help Overlay selber](https://github.com/AnoukMartinez/EP_WS23_Ganz_Khamkaew_Martinez/blob/main/composeApp/src/commonMain/kotlin/Views/HelpOverlay.kt) (Wie man sieht wird dort der Text ersetzt, wenn die Länge des contents gleich 0 ist, also der String leer ist)
+[Hier das Help Overlay selber](https://github.com/AnoukMartinez/EP_WS23_Ganz_Khamkaew_Martinez/blob/main/composeApp/src/commonMain/kotlin/Views/HelpOverlay.kt).
+Wenn etwas schief geht, und der Text mit der Hilfestellung leer sein sollte, wird [hier ein konkreter Hinweis gegeben](https://github.com/AnoukMartinez/EP_WS23_Ganz_Khamkaew_Martinez/blob/main/composeApp/src/commonMain/kotlin/Views/HelpOverlay.kt#L17-L22).
 
 # PoC 4 : Remote Abfrage von Daten für die App
 ## Beschreibung
