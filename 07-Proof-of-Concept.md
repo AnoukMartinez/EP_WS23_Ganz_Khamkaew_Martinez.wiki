@@ -23,6 +23,12 @@ Der Nutzer kann ohne das Bearbeiten der Aufgabe nicht mit der Story fortfahren. 
 Ein Feedback wird immer konstant angezeigt, sobald der Nutzer sich entscheidet, seine Lösung prüfen zu lassen.<br>
 Der Nutzer kann seine Lösung nicht mehr ändern, nachdem er sich entscheidet, diese abzuschicken.
 
+## Implementierung im Code
+[Test Task Composable](https://github.com/AnoukMartinez/EP_WS23_Ganz_Khamkaew_Martinez/blob/main/composeApp/src/commonMain/kotlin/Views/LevelView.kt#L175-L263)<br>
+[Hier ist der Test Task Button im Worldmap View](https://github.com/AnoukMartinez/EP_WS23_Ganz_Khamkaew_Martinez/blob/main/composeApp/src/commonMain/kotlin/Views/Oberwelt.kt#L59-L63)
+
+Hier ein Screen mit einem Textfeld und einem Button. Wenn man Hello World eingibt und auf Prüfen tippt, wird angezeigt ob die Eingabe richtig oder falsch war. Man kann die Eingabe dann nicht mehr verändern, wie im PoC beschrieben
+
 # PoC 2 : Levelauswahl
 
 ## Risiken die wir behandeln möchten
@@ -48,6 +54,10 @@ Der Bereich außerhalb ist nicht clickable und reagiert daher auch nicht auf ant
 <del>Der Fortschritt wird zwischengespeichert, damit bei Verlust der Verbindung nicht immer alle Aufgaben neu bearbeitet werden müssen.</del><br>
 <del>Falls das Bild im System nicht gefunden wird, oder das Gerät zu alt ist um bestimmte Bibliotheken aufzurufe, wird stattdessen ein Text mit einem entsprechendem Hinweis auf den Fehler angezeigt.</del>
 
+## Implementierung im Code
+[Hier der Worldmap/Oberwelt View](https://github.com/AnoukMartinez/EP_WS23_Ganz_Khamkaew_Martinez/blob/main/composeApp/src/commonMain/kotlin/Views/Oberwelt.kt)<br>
+[Hier sind die Level Buttons (Klickbares Haus mit Titel)](https://github.com/AnoukMartinez/EP_WS23_Ganz_Khamkaew_Martinez/blob/main/composeApp/src/commonMain/kotlin/LocationHandler.kt#L24-L25) || [Konkret für Desktop](https://github.com/AnoukMartinez/EP_WS23_Ganz_Khamkaew_Martinez/blob/main/composeApp/src/desktopMain/kotlin/LocationHandler.jvm.kt) || [Konkret für Android](https://github.com/AnoukMartinez/EP_WS23_Ganz_Khamkaew_Martinez/blob/main/composeApp/src/androidMain/kotlin/LocationHandler.android.kt)
+
 # PoC 3 : Erklärungen
 
 ## Risiken die wir behandeln möchten
@@ -66,6 +76,10 @@ Es wird nach dem Klicken keine Erklärung an den Nutzer ausgegeben, und das Popu
 ## Fallbacks
 Eine Fehler wird dem Nutzer angezeigt, in dem der Nutzer darauf hingewiesen wird, dass die Funktion nicht ordnungsgemäß funktioniert, und dass er bitte versuchen soll, das System neu zu starten.
 
+## Implementierung im Code
+[Hier ist der Hilfe Button im Level View](https://github.com/AnoukMartinez/EP_WS23_Ganz_Khamkaew_Martinez/blob/main/composeApp/src/commonMain/kotlin/Views/LevelView.kt#L73-L90) mit einem [Platzhalter Beispiel](https://github.com/AnoukMartinez/EP_WS23_Ganz_Khamkaew_Martinez/blob/main/composeApp/src/commonMain/kotlin/Views/LevelView.kt#L79-L84) dafür welcher Text dort stehen könnte<br>
+[Hier das Help Overlay selber](https://github.com/AnoukMartinez/EP_WS23_Ganz_Khamkaew_Martinez/blob/main/composeApp/src/commonMain/kotlin/Views/HelpOverlay.kt) (Wie man sieht wird dort der Text ersetzt, wenn die Länge des contents gleich 0 ist, also der String leer ist)
+
 # PoC 4 : Remote Abfrage von Daten für die App
 ## Beschreibung
 Der Proof of Concept soll zeigen, dass die die in PoC 1, 2 und 3 genannten Elemente von einer Remoten Quelle abgerufen werden können, um die App nicht ständig zu aktualisieren, sondern effizienter auf dem Neuesten Stand halten zu können.
@@ -79,6 +93,18 @@ Es besteht keine Internetverbindung und es kann nicht auf die remote Daten zugeg
 ## Fall-Backs
 Es werden lokale Skripts zur Verfügung gestellt, die beim letzten Update der App aktualisiert wurden. Diese sind möglicherweise nicht auf dem aktuellstem Stand, aber bieten dem Nutzer weiterhin die Möglichkeit, die App ordnungsgemäß zu benutzen. Der Nutzer wird darauf hingewiesen, dass die Daten möglicherweise veraltet sind.
 
+## Implementierung im Code
+[Hier ist der sehr simple Webserver](https://github.com/AnoukMartinez/EP_WS23_Ganz_Khamkaew_Martinez/tree/main/Webserver)<br>
+[Hier die Skripts die idealerweise vom Webserver geholt werden sollen](https://github.com/AnoukMartinez/EP_WS23_Ganz_Khamkaew_Martinez/tree/main/Webserver/scripts)<br>
+
+[Hier werden die Skripts entweder vom Webserver abgerufen oder lokal verarbeitet](https://github.com/AnoukMartinez/EP_WS23_Ganz_Khamkaew_Martinez/blob/main/composeApp/src/commonMain/kotlin/Models/Level.kt#L18-L50) || [Bei Interesse hier die buildScript Funktion, aber für den PoC nicht so wichtig](https://github.com/AnoukMartinez/EP_WS23_Ganz_Khamkaew_Martinez/blob/main/composeApp/src/commonMain/kotlin/Models/Script.kt#L40-L51) || Sonst noch bei Interesse aber nicht so wichtig, hier nochmal die konkreten Abrufe vom Server [Abstrakt](https://github.com/AnoukMartinez/EP_WS23_Ganz_Khamkaew_Martinez/blob/main/composeApp/src/commonMain/kotlin/GetScriptFromServer.kt), [mit Desktop](https://github.com/AnoukMartinez/EP_WS23_Ganz_Khamkaew_Martinez/blob/main/composeApp/src/desktopMain/kotlin/GetScriptFromServer.kt) und [mit Android](https://github.com/AnoukMartinez/EP_WS23_Ganz_Khamkaew_Martinez/blob/main/composeApp/src/androidMain/kotlin/GetScriptFromServer.kt).
+
+Wenn keine Verbindung zum Server aufgebaut werden kann, wird der Nutzer [hier darüber informiert.](https://github.com/AnoukMartinez/EP_WS23_Ganz_Khamkaew_Martinez/blob/main/composeApp/src/commonMain/kotlin/Views/HomeView.kt#L98-L105) Er kann dann trotzdem mit möglicherweise veralteten Skripts spielen falls gar keine Internetverbindung möglich ist, oder noch einmal die App neu starten.
+
+[Hier sind die Skripts auf die zurückgegriffen wird, falls die Verbindung zum Webserver nicht aufgebaut werden kann](https://github.com/AnoukMartinez/EP_WS23_Ganz_Khamkaew_Martinez/tree/main/composeApp/src/commonMain/kotlin/Models/Scripts)
+
+Wenn das Skript aus irgendeinem Grund leer sein sollte, wird [hier](https://github.com/AnoukMartinez/EP_WS23_Ganz_Khamkaew_Martinez/blob/main/composeApp/src/commonMain/kotlin/Views/LevelView.kt#L117-L123) ein Fehler ausgegeben, mit dem FalseLoad Composable.
+
 # PoC 5 : Funktionalitäten des Systems bleiben erhalten, nachdem die Internetverbindung abgebrochen wurde.
 Dieser Proof of Concept testet die Lauffähigkeit der App bei einem plötzlichen Internetabbruch. 
 
@@ -90,4 +116,8 @@ Es befinden sich keine Daten im Cache und Aufgaben können nicht beendet bzw. Er
 
 ## Fallbacks
 Es wird eine Fehlermeldung angezeigt, in dem darauf hingewiesen wird, dass eine Internetverbindung benötigt wird.
+
+## Implementierung im Code
+
+Siehe oben bei den Remote Abfragen über einen Server.
 
