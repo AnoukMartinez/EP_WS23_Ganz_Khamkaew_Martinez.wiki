@@ -26,19 +26,22 @@ Eine Fehler wird dem Nutzer angezeigt, in dem der Nutzer darauf hingewiesen wird
 Keine Risiken werden behandelt, aber es wird eine wichtige Kernfunktionalität validiert (In diesem Fall die Levelauswahl).
 
 ## Beschreibung
-Als zwiter Proof of Concept fungiert ein Prototyp für die Levelauswahl. Es wird ein Bild mit drei roten Punkten mit Ausrufezeichen und einem Titel angezeigt. Wenn auf einen der Punkte geklickt wird, wird ein neues Bild passend zu dem Titel angezeigt. Danach wird das Aufrufezeichen von der Übersicht entfernt und durch einen Haken ersetzt.
+Als zweiter Proof of Concept fungiert ein Prototyp für die Levelauswahl. Es wird ein Bild mit drei Häusern, die jeweils noch einen Titel haben, und einer Überschrift angezeigt.<br>
+Wenn auf einen der Titel geklickt wird, wird ein Level mit einigen Dialoglinien angezeigt.
+Wenn der Nutzer dann wieder zur Worldmap zurückkehrt, ist neben dem Level ein grüner Haken (die Location wurde besichtigt) und ein OK (Die Location wurde komplett durchgespielt, Funktion muss allerdings nicht vollständig implementiert werden/Ist für den PoC nicht relevant).
 
 ## Exit Kriterium
-Alle Locations wurden besichtigt, und die drei Punkte haben alle einen Haken statt dem Ausrufezeichen.
+Alle Locations wurden besichtigt, und die vier Locations haben alle ein grünes Häkchen neben dem Haus.
 
 ## Fail Kriterium
+Der Nutzer klickt außerhalb von dem Bereich, der auf das Level leiten soll.<br>
 Das System reagiert nicht aus das Klicken bestimmter Locations.<br>
 Die Location die angezeigt wird, passt nicht zu der Location Beschreibung.<br>
 Das Bild für die entsprechende Location wird nicht gefunden.
 
 ## Fallbacks
+Der ganze Bereich (Haus und Titel) sind clickable, damit der Nutzer nicht daneben klicken kann. Der Bereich außerhalb ist nicht clickable und reagiert daher auch nicht auf antippen durch den Nutzer.<br>
 Der Fortschritt wird zwischengespeichert, damit bei Verlust der Verbindung nicht immer alle Aufgaben neu bearbeitet werden müssen.
-Eine Fehler wird dem Nutzer angezeigt, in dem der Nutzer darauf hingewiesen wird, dass die Funktion nicht ordnungsgemäß funktioniert, und dass er bitte versuchen soll, das System neu zu starten.<br>
 Falls das Bild im System nicht gefunden wird, oder das Gerät zu alt ist um bestimmte Bibliotheken aufzurufe, wird stattdessen ein Text mit einem entsprechendem Hinweis auf den Fehler angezeigt.
 
 # PoC 3 : Erklärungen
@@ -54,25 +57,23 @@ Der Nutzer konnte erfolgreich auf das Fragezeichen tippen, und es wurde eine Erk
 
 ## Fail Kriterien
 Das System reagiert nicht auf das Klicken des Fragezeichen Symbols.<br>
-Es wird nach dem Klicken keine Erklärung an den Nutzer ausgegeben.<br>
-Das Popup mit den Erklärungen ist nach dem Klicken leer.
+Es wird nach dem Klicken keine Erklärung an den Nutzer ausgegeben, und das Popup ist leer.<br>
 
 ## Fallbacks
 Eine Fehler wird dem Nutzer angezeigt, in dem der Nutzer darauf hingewiesen wird, dass die Funktion nicht ordnungsgemäß funktioniert, und dass er bitte versuchen soll, das System neu zu starten.
 
-# PoC 4 : Firebase Integration mit Multiplatform-App
+# PoC 4 : Remote Abfrage von Daten für die App
 ## Beschreibung
-Der Proof of Concept soll zeigen, dass die die in PoC 1, 2 und 3 genannten Elemente von der Datenbank abgerufen werden können.
+Der Proof of Concept soll zeigen, dass die die in PoC 1, 2 und 3 genannten Elemente von einer Remoten Quelle abgerufen werden können, um die App nicht ständig zu aktualisieren, sondern effizienter auf dem Neuesten Stand halten zu können.
 
 ## Exit-Kriterium
-Es kann auf die benötigten Daten zugegriffen werden.
+Es kann auf die benötigten Daten zugegriffen werden, und die neuen Skripts werden in der Applikation gerendert.
 
 ## Fail-Kriterium
-Es besteht keine Internetverbindung und es kann nicht auf die Daten zugegriffen werden. 
+Es besteht keine Internetverbindung und es kann nicht auf die remote Daten zugegriffen werden. 
 
 ## Fall-Backs
-Dem Nutzer werden die durch Firebase gecachten Daten zur Verfügung gestellt, um die Aufgaben zu beenden und Erklärungen abzurufen.
-Sollte es keine gecachten Daten geben, werden die Nutzer*innen darauf hingewiesen, dass eine Internetverbindung zur Aktualisierung der Daten benötigt wird.
+Es werden lokale Skripts zur Verfügung gestellt, die beim letzten Update der App aktualisiert wurden. Diese sind möglicherweise nicht auf dem aktuellstem Stand, aber bieten dem Nutzer weiterhin die Möglichkeit, die App ordnungsgemäß zu benutzen. Der Nutzer wird darauf hingewiesen, dass die Daten möglicherweise veraltet sind.
 
 # PoC 5 : Funktionalitäten des Systems bleiben erhalten, nachdem die Internetverbindung abgebrochen wurde.
 Dieser Proof of Concept testet die Lauffähigkeit der App bei einem plötzlichen Internetabbruch. 
