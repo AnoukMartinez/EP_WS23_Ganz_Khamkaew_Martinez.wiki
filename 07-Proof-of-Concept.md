@@ -104,8 +104,6 @@ Wenn keine Verbindung zum Server aufgebaut werden kann, wird der Nutzer [hier da
 
 [Hier sind die Skripts auf die zurückgegriffen wird, falls die Verbindung zum Webserver nicht aufgebaut werden kann](https://github.com/AnoukMartinez/EP_WS23_Ganz_Khamkaew_Martinez/tree/main/composeApp/src/commonMain/kotlin/Models/Scripts)
 
-Wenn das Skript aus irgendeinem Grund leer sein sollte, wird [hier](https://github.com/AnoukMartinez/EP_WS23_Ganz_Khamkaew_Martinez/blob/main/composeApp/src/commonMain/kotlin/Views/LevelView.kt#L117-L123) ein Fehler ausgegeben, mit dem FalseLoad Composable.
-
 # PoC 5 : Funktionalitäten des Systems bleiben erhalten, nachdem die Internetverbindung abgebrochen wurde.
 Dieser Proof of Concept testet die Lauffähigkeit der App bei einem plötzlichen Internetabbruch. 
 
@@ -116,9 +114,9 @@ Aufgaben und Erklärungen konnten abgerufen werden, selbst wenn keine Internetve
 Es befinden sich keine Daten im Cache und Aufgaben können nicht beendet bzw. Erklärungen abgerufen werden
 
 ## Fallbacks
-Es wird eine Fehlermeldung angezeigt, in dem darauf hingewiesen wird, dass eine Internetverbindung benötigt wird.
+Es wird eine Fehlermeldung angezeigt, indem darauf hingewiesen wird, dass man eine Internet Verbindung aufbauen soll oder die App neu starten soll.
 
 ## Implementierung im Code
 
-Siehe oben bei den Remote Abfragen über einen Server.
+Wenn das Skript aus irgendeinem Grund leer sein sollte, wird [hier](https://github.com/AnoukMartinez/EP_WS23_Ganz_Khamkaew_Martinez/blob/main/composeApp/src/commonMain/kotlin/Views/LevelView.kt#L117-L123) ein Fehler ausgegeben, mit dem FalseLoad Composable, was immer ein Problem und eine Antwort schildert.
 
