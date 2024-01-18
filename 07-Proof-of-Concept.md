@@ -45,8 +45,7 @@ Alle Locations wurden besichtigt, und die vier Locations haben alle ein grünes 
 ## Fail Kriterium
 Der Nutzer klickt außerhalb von dem Bereich, der auf das Level leiten soll.<br>
 Das System reagiert nicht aus das Klicken bestimmter Locations.<br>
-Die Location die angezeigt wird, passt nicht zu der Location Beschreibung.<br>
-Das Bild für die entsprechende Location wird nicht gefunden.
+Die Location die angezeigt wird, passt nicht zu der Location Beschreibung.
 
 ## Fallbacks
 Der ganze Bereich (Haus und Titel) sind clickable, damit der Nutzer nicht daneben klicken kann.<br>
