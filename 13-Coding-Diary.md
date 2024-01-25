@@ -21,7 +21,7 @@
     * [PreCompose](https://tlaster.github.io/PreCompose/) sah passend aus (Simple Funktionalitäten, Scene System ist einfach zu verstehen und zu implementieren)
         * Zunächst Schwierigkeiten bei der Integrierung, dann allerdings sehr einfache Implementierung
 
-### 14.01.2023
+### 14.01.2024
 * JSON Deserialization
     * Plan, Scripts und Aufgaben als JSON zu speichern
     * Zuerst Versuch interne Bibliothek und kotlinx Serialisation zu benutzen, aber ließ sich nicht importieren, und die meisten Online Tutorials waren auf Java oder Maven bezogen
@@ -29,4 +29,9 @@
     * Dann Tipp für Jackson
         * Zunächst Schwierigkeiten, aber dann Tutorial speziell für [Kotlin Integration](https://github.com/FasterXML/jackson-module-kotlin) gefunden
         * Funktionierte ohne Probleme wenn JSON als String Variable im Code ist
+
+### 22.01.2024
+Gedanken zur Architektur der App
+https://miro.com/app/board/uXjVNbIlvko=/
+![image](https://github.com/AnoukMartinez/EP_WS23_Ganz_Khamkaew_Martinez/assets/22712239/193b4d6d-8606-42ee-b4d3-c79e9b4a8060)
 
