@@ -30,8 +30,21 @@
         * Zunächst Schwierigkeiten, aber dann Tutorial speziell für [Kotlin Integration](https://github.com/FasterXML/jackson-module-kotlin) gefunden
         * Funktionierte ohne Probleme wenn JSON als String Variable im Code ist
 
+### 17.01.2024
+* Webserver statt Datenbank
+    * Datenbank funktioniert nicht, also stattdessen kleiner lokaler Server mit NodeJS und Express
+    * Simple HTTP Requests vom Kotlin Backend 
+        * mit [Ktor](https://ktor.io/)
+        * JSON wird vom Server geschickt dann mit Jackson verarbeitet
+    * Schwierigkeiten, funktionierte zunächst nur auf Android, und dort ließ die App keine Klartextkommunikation vom Server zu
+        * Ändern des Android Manifests
+        * Einfügen der Line ```android:usesCleartextTraffic="true"```, funktionierte dann einwandfrei
+    * Auf Desktop nutzen eines geeigneten Http Clients
+        * CIO funktionierte zuerst nicht
+        * Stattdessen Java, funktionierte dann einwandfrei
+
 ### 22.01.2024
-Gedanken zur Architektur der App
-https://miro.com/app/board/uXjVNbIlvko=/
+* Gedanken zur Architektur der App
+* https://miro.com/app/board/uXjVNbIlvko=/
 ![image](https://github.com/AnoukMartinez/EP_WS23_Ganz_Khamkaew_Martinez/assets/22712239/193b4d6d-8606-42ee-b4d3-c79e9b4a8060)
 
