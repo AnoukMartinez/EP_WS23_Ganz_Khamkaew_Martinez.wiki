@@ -1,6 +1,6 @@
 # Erfahrungen und Milestones mit Compose Multiplatform
 
-## Einarbeitung in Compose Multiplatform und Implementierung der PoCs
+## 1. Einarbeitung in Compose Multiplatform und Implementierung der PoCs
 ### 08.12.23
 - Anfang unserer Multiplattform Recherche und Tutorial 
     - [Multiplatform Get Started!](https://www.jetbrains.com/help/kotlin-multiplatform-dev/compose-multiplatform-getting-started.html)
@@ -21,6 +21,8 @@
     * [PreCompose](https://tlaster.github.io/PreCompose/) sah passend aus (Simple Funktionalitäten, Scene System ist einfach zu verstehen und zu implementieren)
         * Zunächst Schwierigkeiten bei der Integrierung, dann allerdings sehr einfache Implementierung
 
+
+## 2. Externe Datenquellen mit JSON
 ### 14.01.2024
 * JSON Deserialization
     * Plan, Scripts und Aufgaben als JSON zu speichern
@@ -43,8 +45,49 @@
         * CIO funktionierte zuerst nicht
         * Stattdessen Java, funktionierte dann einwandfrei
 
+## 3. Overhaul der Architektur und Level Funktionalitäten
 ### 22.01.2024
 * Gedanken zur Architektur der App
-* https://miro.com/app/board/uXjVNbIlvko=/
-![image](https://github.com/AnoukMartinez/EP_WS23_Ganz_Khamkaew_Martinez/assets/22712239/193b4d6d-8606-42ee-b4d3-c79e9b4a8060)
+* [siehe Miro](https://miro.com/app/board/uXjVNbIlvko=/)
+<img src="https://github.com/AnoukMartinez/EP_WS23_Ganz_Khamkaew_Martinez/assets/22712239/193b4d6d-8606-42ee-b4d3-c79e9b4a8060" width="800"/>
 
+### 25.01.2024
+* Overhaul des Level Aufbaus im Code
+    * Setting Bar, Dialogue, Hintergrund und Inspection alle seperat als Overlay um später zwischen den Ansichten zu wechseln, ohne zwischen Screens zu navigieren
+    * Siehe Miro Architektur Diagramm
+
+### 30.01.2024
+* Location Darstellung basiert jetzt auf Room Liste und nicht mehr auf den jeweiligen Locations nach Enum
+    * Eine Location hat mehrere Räume zwischen denen hin und her navigiert werden soll
+
+### 11.02.2024
+* Problem mit Precompose
+    * Feature für generellere Pfade mit Variablen (z.B /student/{id}) funktioniert nur mit Java 11
+    * Projekt läuft allerdings auf Java 1.8
+        * Ähnliches Problem [hier beschrieben](https://stackoverflow.com/questions/48988778/cannot-inline-bytecode-built-with-jvm-target-1-8-into-bytecode-that-is-being-bui)
+        * Ändern JVM Target auf 11
+    * Gibt im Code Fehler aus, kompiliert und läuft aber trotzdem (Fehler nur von IDE Seite angestrichen)
+        * Neues Problem: .exe kann nicht mehr mit gradle Tools generiert werden
+        * Noch keine Lösung, allerdings auch noch kein Fokus auf final Build da Projekt noch in der Entwicklung ist
+
+### 13.02.2024
+* Overhaul der Student Profiles
+* Werden jetzt aus JSON gelesen, verarbeitet und dann in der UI angezeigt mit den jeweiligen Daten
+
+### 14.02.2024 - 16.02.2024
+* Overhaul Level komplett
+* Wechselt zwischen den States und zeigt die jeweiligen Overlays an
+* Grafiken und Worldmap überarbeitet
+
+![grafik](https://github.com/AnoukMartinez/EP_WS23_Ganz_Khamkaew_Martinez/assets/92312207/606e4aeb-328c-4b7f-ab57-6ef3425899b4)
+
+Stand jetzt, alle PoCs sind so weit implementiert, alle Anforderungen die in den Open Spaces geschildert wurden sind soweit erfüllt. Das einzige was vielleicht noch fehlt ist ein Punktesystem für das Lösen der Aufgaben. Sonst ist der Code soweit fertig, alles was jetzt noch kommen sind...
+
+## 4. Optionale Features
+* **Ausstehende Optionale Features**
+    * (Punkte/Bewertungssystem)
+    * Character Creation
+    * Mehr Aufgabentypen
+    * Grafik Overhaul fortsetzen (Hintergründe und Sprites)
+    * Persistente Daten (Keine Priorität soweit, würde wahrscheinlich mehrere Tage in Anspruch nehmen)
+    * Ziehen der Daten aus dem Server und eventuell aktualisieren und Live Updates dieser
