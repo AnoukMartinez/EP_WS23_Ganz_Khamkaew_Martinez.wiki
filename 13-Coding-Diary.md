@@ -85,9 +85,9 @@ Stand jetzt, alle PoCs sind so weit implementiert, alle Anforderungen die in den
 
 ## 4. Optionale Features
 * **Ausstehende Optionale Features**
-    * (Punkte/Bewertungssystem)
+    * <del>(Punkte/Bewertungssystem)</del>
     * Character Creation
     * Mehr Aufgabentypen
-    * Grafik Overhaul fortsetzen (Hintergründe und Sprites)
+    * <del>Grafik Overhaul fortsetzen (Hintergründe und Sprites)</del>
     * Persistente Daten (Keine Priorität soweit, würde wahrscheinlich mehrere Tage in Anspruch nehmen)
-    * Ziehen der Daten aus dem Server und eventuell aktualisieren und Live Updates dieser
+    * <del>Ziehen der Daten aus dem Server und eventuell aktualisieren und Live Updates dieser</del>
