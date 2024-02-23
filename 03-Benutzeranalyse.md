@@ -4,3 +4,6 @@
 ![Eva_v2](https://github.com/AnoukMartinez/EP_WS23_Ganz_Khamkaew_Martinez/assets/22712239/05593f84-67b0-459b-8b10-b440b0ad93cb)
 ![Raphaela_v2](https://github.com/AnoukMartinez/EP_WS23_Ganz_Khamkaew_Martinez/assets/22712239/5cf12237-fb4a-48e8-a53b-551b1bae90da)
 ![BoWang_v2](https://github.com/AnoukMartinez/EP_WS23_Ganz_Khamkaew_Martinez/assets/22712239/e65b2769-4069-4485-b3d6-23327d994d9a)
+
+## Stakeholderanalyse
+![](https://raw.githubusercontent.com/AnoukMartinez/EP_WS23_Ganz_Khamkaew_Martinez/main/Artefakte/Stakeholderanalyse.png)
