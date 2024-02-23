@@ -8,4 +8,4 @@ Um die Beteiligten am Problem besser zu verstehen, haben wir sowohl ein Domänen
 
 ![](https://raw.githubusercontent.com/AnoukMartinez/EP_WS23_Ganz_Khamkaew_Martinez/main/Artefakte/Stakeholderanalyse.png)
 
-![](https://raw.githubusercontent.com/AnoukMartinez/EP_WS23_Ganz_Khamkaew_Martinez/main/Artefakte/domaenenmodell_v3.png)
+Domänenmodell siehe eigener Abschnitt.
