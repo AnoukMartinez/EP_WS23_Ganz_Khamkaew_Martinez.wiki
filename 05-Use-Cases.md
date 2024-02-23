@@ -1,1 +1,1 @@
-tbd
+https://github.com/AnoukMartinez/EP_WS23_Ganz_Khamkaew_Martinez/blob/main/Artefakte/Use%20Cases.pdf
